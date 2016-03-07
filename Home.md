@@ -119,3 +119,18 @@ Client GUI
 
 Can be accessed at http://localhost:8080/direct_floods_form.php
 
+Client GUI can be used to handle direct floods without signature attacks. These are attacks which do not have any signature associated with them, and can be handled by SENSS constantly monitoring its traffic, and blocking traffic when a certain anamoly is detected.
+
+Traffic Query
+
+Observation Time - Duration to observe the traffic
+Total Request - Total number of requests
+Tag - IN/OUT/SELF 
+ISP - Choose the parnering ISP
+
+![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/Screen.Shot.2016-03-07.at.3.03.49.PM.png)
+
+View Logs
+View the traffic queries and take action
+![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/Screen.Shot.2016-03-07.at.3.04.15.PM.png)
+
