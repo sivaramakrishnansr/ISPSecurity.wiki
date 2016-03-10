@@ -68,6 +68,7 @@ http://localhost:8181/index.php
 Functionalities:-
 
 <h3>Login</h3> 
+
 A two factor authentication is used to validate the ISP.
 ![] (https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.Login.png)
 
@@ -87,6 +88,7 @@ Controller Port - Port at which the controller is running
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.Add.Switch.png)
 
 <h3>Remove Switch</h3>
+
 Removes the switch from the topology by disconnecting the switch from the controller and uninstalling Openvswitch. 
 Name of the switch - Used for logging. In the case of a switch between Alabama(unique_number is 2) and Los Angeles(unique_number is 5) , the name of the switch is i2a5
 
@@ -111,6 +113,7 @@ Public Key/RPKI - Method adopted to verify the ownership of the IP prefixes.
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.Add.Customer.png)
 
 <h3>View Customer</h3>
+
 Views all the customers
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.View.Customer.png)
 
@@ -132,6 +135,7 @@ ISP - Choose the partnering ISP
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/Screen.Shot.2016-03-07.at.3.03.49.PM.png)
 
 <h3>View Logs</h3>
+
 View the traffic queries and take action
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/Screen.Shot.2016-03-07.at.3.04.15.PM.png)
 
