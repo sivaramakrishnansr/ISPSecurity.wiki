@@ -71,7 +71,8 @@ A two factor authentication is used to validate the ISP.
 
 <h3>Add Switch</h3>
 
-Add a new switch to the existing topology. 
+Add a new switch to the existing topology.
+ 
 Name of the switch - Used for logging. In the case of a switch between Alabama(unique_number is 2) and Los Angeles(unique_number is 5) , the name of the switch is i2a5
 
 Switch Username - Username of the node in deterlab running the switch
