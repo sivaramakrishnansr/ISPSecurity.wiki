@@ -88,6 +88,7 @@ Controller Port - Port at which the controller is running
 <h3>Remove Switch</h3>
 
 Removes the switch from the topology by disconnecting the switch from the controller and uninstalling Openvswitch. 
+
 Name of the switch - Used for logging. In the case of a switch between Alabama(unique_number is 2) and Los Angeles(unique_number is 5) , the name of the switch is i2a5
 
 Switch Username - Username of the node in deterlab running the switch
