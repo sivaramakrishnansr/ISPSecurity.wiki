@@ -4,9 +4,7 @@
 
 Script is used to convert GraphML file into a mininet topology file. Topology Zoo provides several topologies in the GrpahML form. You can find the different topologies here.
 
-Input
-
-python graph_to_mininet.py -f path_to_graphml_file
+`python graph_to_mininet.py -f path_to_graphml_file`
 
 2) mininet_to_deter.py
 
@@ -17,7 +15,7 @@ Script is used to convert the mininet file obtained in the previous version to N
 A file generated in the Setup foldler which maps individual ASN to an unique number.
 To access ASN Albama, look up for the number allocated in list_of_cities. For example, if Alabama is allocated 2,you could access Alabama,by
 
-ssh i2.experiment_name.project_name
+`ssh i2.experiment_name.project_name`
 
 Note:
 Each link between ASNs contains an OpenVSwitch which is used for the traffic_query and traffic_filter commands. To access this OpenVSwitch,
