@@ -131,8 +131,11 @@ Client GUI can be used to handle direct floods without signature attacks. These 
 Sending traffic query request to the SENSS server.
 
 Observation Time - Duration to observe the traffic
+
 Total Request - Total number of requests
+
 Tag - IN/OUT/SELF 
+
 ISP - Choose the partnering ISP
 
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/Screen.Shot.2016-03-07.at.3.03.49.PM.png)
