@@ -56,9 +56,9 @@ ssh controller.experiment_name.project_name
 python setup.py controller_ip
 
 
-SENSS
+<h1>SENSS</h1>
 
-SENSS Server
+<h2>SENSS Server</h2>
 
 ssh user_name@users.deterlab.net -L 8118:controller.experiment_name.project_name.isi.deterlab.net:80
 
@@ -67,11 +67,11 @@ http://localhost:8181/index.php
 
 Functionalities:-
 
-Login 
+<h3>Login</h3> 
 A two factor authentication is used to validate the ISP.
 ![] (https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.Login.png)
 
-Add Switch
+<h3>Add Switch</h3>
 
 Add a new switch to the existing topology. 
 Name of the switch - Used for logging. In the case of a switch between Alabama(unique_number is 2) and Los Angeles(unique_number is 5) , the name of the switch is i2a5
@@ -86,7 +86,7 @@ Controller Port - Port at which the controller is running
 
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.Add.Switch.png)
 
-Remove Switch
+<h3>Remove Switch</h3>
 Removes the switch from the topology by disconnecting the switch from the controller and uninstalling Openvswitch. 
 Name of the switch - Used for logging. In the case of a switch between Alabama(unique_number is 2) and Los Angeles(unique_number is 5) , the name of the switch is i2a5
 
@@ -96,12 +96,13 @@ Switch Password - Password of the node in deterlab running the switch
 
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.Remove.Switch.png)
 
-Logs
+<h3>Logs</h3>
 
 Logs the requests/response from the customer.
 ![] (https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/Screen.Shot.2016-03-07.at.2.55.15.PM.png)
 
-Add Customer
+<h3>Add Customer</h3>
+
 Enables the ISP to add a new customer
 Customer Name - Name of the customer
 IP Prefix - IP prefixes which are owned by the customers
@@ -109,28 +110,28 @@ Public Key/RPKI - Method adopted to verify the ownership of the IP prefixes.
 
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.Add.Customer.png)
 
-View Customer
+<h3>View Customer</h3>
 Views all the customers
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/SENSS.-.View.Customer.png)
 
 
 
-Client GUI
+<h3>Client GUI</h3>
 
 Can be accessed at http://localhost:8080/direct_floods_form.php
 
 Client GUI can be used to handle direct floods without signature attacks. These are attacks which do not have any signature associated with them, and can be handled by SENSS constantly monitoring its traffic, and blocking traffic when a certain anamoly is detected.
 
-Traffic Query
+<h3>Traffic Query</h3>
 
 Observation Time - Duration to observe the traffic
 Total Request - Total number of requests
 Tag - IN/OUT/SELF 
-ISP - Choose the parnering ISP
+ISP - Choose the partnering ISP
 
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/Screen.Shot.2016-03-07.at.3.03.49.PM.png)
 
-View Logs
+<h3>View Logs</h3>
 View the traffic queries and take action
 ![](https://raw.githubusercontent.com/sivaramakrishnansr/ISPSecurity/master/Screen.Shot.2016-03-07.at.3.04.15.PM.png)
 
