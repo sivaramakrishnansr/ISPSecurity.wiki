@@ -122,7 +122,7 @@ Views all the customers
 
 <h3>Client GUI</h3>
 
-Can be accessed at http://localhost:8080/direct_floods_form.php
+Can be accessed at `http://localhost:8080/direct_floods_form.php`
 
 Client GUI can be used to handle direct floods without signature attacks. These are attacks which do not have any signature associated with them, and can be handled by SENSS constantly monitoring its traffic, and blocking traffic when a certain anamoly is detected.
 
