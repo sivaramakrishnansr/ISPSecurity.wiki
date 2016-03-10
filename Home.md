@@ -128,6 +128,8 @@ Client GUI can be used to handle direct floods without signature attacks. These 
 
 <h3>Traffic Query</h3>
 
+Sending traffic query request to the SENSS server.
+
 Observation Time - Duration to observe the traffic
 Total Request - Total number of requests
 Tag - IN/OUT/SELF 
