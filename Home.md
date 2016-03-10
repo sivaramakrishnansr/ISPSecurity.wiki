@@ -2,7 +2,7 @@
 
 1) graph_to_mininet.py
 
-Script is used to convert GraphML file into a mininet topology file. Topology Zoo provides several topologies in the GrpahML form. You can find the different topologies here.
+Script is used to convert GraphML file into a mininet topology file. Topology Zoo provides several topologies in the GrpahML form. You can find the different topologies [here](http://www.topology-zoo.org/dataset.html).
 
 `python graph_to_mininet.py -f path_to_graphml_file`
 
