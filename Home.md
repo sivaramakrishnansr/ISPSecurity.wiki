@@ -63,8 +63,6 @@ ssh controller.experiment_name.project_name
 To access the Server GUI:-
 `http://localhost:8181/index.php`
 
-Functionalities:-
-
 <h3>Login</h3> 
 
 A two factor authentication is used to validate the ISP.
