@@ -32,14 +32,17 @@ This script is used to check if all the nodes which are setup in the experiment 
 5) Setting up the controller
 
 Install the dependencies for controller
-sudo python ryu_dependnties/install.py
+
+`sudo python ryu_dependnties/install.py`
 
 Install RYU
-`cd ryu/ryu`
+
+`cd ryu/ryu`<br />
 `sudo python setup.py install`
 
 Run controller
-`cd ryu/ryu/app/`
+
+`cd ryu/ryu/app/`<br/>
 `sudo ryu-manager ofctl_rest.py --ofp-list-host {ip_of_controller}`
 
 Install Apache
